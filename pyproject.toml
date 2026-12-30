@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl-environments"
+version = "0.1.0"
+description = "Inspectable delayed-choice environments and bounded conformance checks"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+rl-environments = "rl_environments.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
