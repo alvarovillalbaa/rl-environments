@@ -1,6 +1,10 @@
 # rl-environments
 
-Last updated: 2026-11-19
+<!-- project-family:start -->
+> **Project family:** [AI Research Lab](https://github.com/alvarovillalbaa#ai-research-lab) · **Area:** Reinforcement-learning environments
+<!-- project-family:end -->
+
+Last updated: 2026-12-30
 
 Provide reusable environments and task protocols for independent reinforcement-learning consumers.
 
@@ -11,8 +15,8 @@ source snapshot passed an offline wheel build, fresh isolated installation,
 native/console checks and 30 installed tests. Broader environment families remain
 planned.
 
-The canonical [Lab acceptance report](../lab/docs/results/2026/11-16/rl-installed-acceptance.md)
-and [receipt](../lab/docs/results/2026/11-16/rl-installed-acceptance-v1.json)
+The canonical Lab acceptance report (local Lab record `docs/results/2026/11-16/rl-installed-acceptance.md`)
+and receipt (local Lab record `docs/results/2026/11-16/rl-installed-acceptance-v1.json`)
 record five wheels, four fresh environments and 122 installed tests across the
 four candidate components and the declared old runtime dependency. Acceptance
 used explicitly staged local wheels with --no-deps under the approved storage
@@ -21,7 +25,7 @@ outside that proof.
 
 The additive `causal-discovery/v1` candidate provides hidden binary mechanisms,
 probe/forecast actions, exact rewards and replayable snapshots. Its own
-[B29 acceptance](../lab/docs/results/2026/11-17/causal-discovery-study.md) passed
+B29 acceptance (local Lab record `docs/results/2026/11-17/causal-discovery-study.md`) passed
 one offline wheel, one fresh independent environment, all 50 current component
 tests and the full 9,024-episode study plus source repeat. Native ledger replay
 and installed byte/consumer readback passed; owned roots are removed. Earlier
@@ -30,7 +34,7 @@ receipts keep their historical module sets and scopes.
 The additive [goal-grid/v1 contract](docs/specs/goal-grid-v1.md) provides
 deterministic navigation, replay-validated snapshots, complete episode readers
 and first-hit hindsight certificates. Its separate
-[A22 acceptance](../lab/docs/results/2026/11-17/hindsight-replay-study.md) passed
+A22 acceptance (local Lab record `docs/results/2026/11-17/hindsight-replay-study.md`) passed
 all 60 installed component tests, the independent goal-relabel example, exact
 source/repeat/installed learning equality and retained-table/update readback.
 The component owns no replay-pool or training policy. Earlier runtime modules
@@ -47,7 +51,7 @@ The additive [resource-budget/v1 contract](docs/specs/resource-budget-v1.md)
 separates service reward from resource use and retains every prefix overspend,
 including violations hidden by later refills. All actions remain legal while
 running. Native replay and exhaustive finite kernels support independent
-consumers. Its [A24 acceptance](../lab/docs/results/2026/11-18/budget-policy-study.md)
+consumers. Its A24 acceptance (local Lab record `docs/results/2026/11-18/budget-policy-study.md`)
 passed a fresh isolated 11-module wheel and all 72 component tests. Lab owns
 training and any affordability guard; raw learned policies still violate budgets.
 The earlier nine runtime modules, metadata and selected composition are unchanged.
@@ -55,7 +59,7 @@ The earlier nine runtime modules, metadata and selected composition are unchange
 The additive [solvable-maze/v1 contract](docs/specs/solvable-maze-v1.md) provides
 seeded task generation with shortest native solution certificates, local-only
 observations and strict prefix/JSON replay. Its
-[A26 acceptance](../lab/docs/results/2026/11-18/solvable-maze-study.md) passes a
+A26 acceptance (local Lab record `docs/results/2026/11-18/solvable-maze-study.md`) passes a
 fresh twelve-module wheel, all 84 component tests and an independent generated
 task consumer. Earlier eleven runtime modules and metadata are unchanged. Lab
 owns the three teacher policies and Q learner; solvability does not guarantee
@@ -63,7 +67,7 @@ student generalization.
 
 The additive [information-discovery/v1 contract](docs/specs/information-discovery-v1.md)
 provides a hidden binary goal, informative probe, independent random screen and
-strict replay. Its [A27 acceptance](../lab/docs/results/2026/11-18/information-novelty-study.md)
+strict replay. Its A27 acceptance (local Lab record `docs/results/2026/11-18/information-novelty-study.md`)
 passes a fresh thirteen-module wheel, all 98 component tests, independent native
 consumers and complete source/installed study execution. The earlier twelve
 runtime modules and dependency-free metadata remain unchanged. Lab owns the
@@ -74,7 +78,7 @@ The additive [cooperation-signaling/v1 contract](docs/specs/cooperation-signalin
 provides separate speaker/listener turns, private-target/public-message
 observations, an explicit symbol channel and strict prefix replay. Fourteen
 focused source checks and the independent example pass. A28's
-[separate acceptance](../lab/docs/results/2026/11-18/cooperation-crossplay-study.md)
+separate acceptance (local Lab record `docs/results/2026/11-18/cooperation-crossplay-study.md`)
 passes all 112 installed component tests, exhaustive selected prefixes and full
 source/repeat/installed cross-play execution. Earlier thirteen modules, metadata
 and installation receipts retain their scope. Lab owns communication learners
@@ -83,7 +87,7 @@ and partner comparisons; the component adds no partner adapter.
 The additive [bit-control/v1 contract](docs/specs/bit-control-v1.md) supplies
 two-bit goal control with irrelevant cyclic observations, distinct deadline/end
 rules and atomic complete-prefix replay. Fourteen focused checks cover all
-1,008 selected state/action edges. B30's [separate acceptance](../lab/docs/results/2026/11-18/representation-study.md)
+1,008 selected state/action edges. B30's separate acceptance (local Lab record `docs/results/2026/11-18/representation-study.md`)
 passes the new sixteen-module wheel, all 140 component tests and complete native
 representation/Q studies. Earlier fifteen modules, metadata and selected pins
 remain unchanged. This component owns no clustering, abstraction learner or Q
@@ -97,7 +101,7 @@ dynamics with partial or reset-only goal cues. Immutable public observations
 expose the configured cue; explicit privileged observations/snapshots remain teacher
 and auditor capabilities. Twenty focused source checks, all 160 installed
 component tests and an independent 96-episode consumer pass. B27's
-[separate study](../lab/docs/results/2026/11-18/privileged-study.md) compares
+separate study (local Lab record `docs/results/2026/11-18/privileged-study.md`) compares
 privileged/restricted teachers and public reactive/history imitation. Earlier
 sixteen runtime modules, dependency metadata and selected pins are unchanged;
 the component owns no teacher optimizer or student fitter.
@@ -105,7 +109,7 @@ the component owns no teacher optimizer or student fitter.
 The additive [reward-goal/v1 contract](docs/specs/reward-goal-v1.md) provides
 hidden linear rewards, public ternary comparisons, terminal route choice and
 strict atomic prefix replay. Ten focused controls and an independent 15-episode
-consumer pass. B28's [separate acceptance](../lab/docs/results/2026/11-18/goals-study.md)
+consumer pass. B28's separate acceptance (local Lab record `docs/results/2026/11-18/goals-study.md`)
 passes the new eighteen-module wheel, all 170 installed tests and complete
 goal-inference/query studies. Earlier seventeen runtime modules and dependency
 metadata are unchanged. Catalogue inference and comparison planning stay in Lab.
@@ -114,10 +118,12 @@ The additive [disruption-route/v1 contract](docs/specs/disruption-route-v1.md)
 provides two-leg route choices with persistent hidden disruptions, public chosen
 route feedback and strict atomic complete-prefix replay. Twelve focused controls
 and the independent 72-episode consumer pass. B23's
-[separate acceptance](../lab/docs/results/2026/11-18/tail-risk-study.md) passes
+separate acceptance (local Lab record `docs/results/2026/11-18/tail-risk-study.md`) passes
 the new nineteen-module wheel, all 182 installed tests and complete finite
 return-tail studies. Earlier eighteen runtime modules and dependency metadata
 are unchanged. Probability laws, policies and risk optimization remain in Lab.
+
+[2027 plan for the two-step evidence task and rollout replay](docs/roadmap/2027.md)
 
 ## Independent use
 
@@ -131,19 +137,19 @@ Run it with
 The [snapshot JSON codec](docs/specs/snapshot-json-v1.md) transports complete
 delayed-choice, chain and switch snapshots. Its Lab replay verifies separate
 producer and receiver processes in both directions between CPython 3.11 and 3.14.
-The [installed-wheel follow-up](../lab/docs/results/2026/11-19/snapshot-process-installed-study.md)
+The installed-wheel follow-up (local Lab record `docs/results/2026/11-19/snapshot-process-installed-study.md`)
 reproduces all four pairings and passes all 199 native tests on each interpreter
 from fresh offline installations of one wheel.
 
 The codec also transports `disruption-route/v1` prefixes. The
-[routing replay](../lab/docs/results/2026/11-19/disruption-snapshot-transport-study.md)
+routing replay (local Lab record `docs/results/2026/11-19/disruption-snapshot-transport-study.md`)
 checks installed producers and receivers on Python 3.11 and 3.14, including
 the full private mask in the packet and its public projection after restore.
 
 Information Discovery packets preserve the seed and action prefix across
 processes. A worked example follows an independent screen draw and the
 posterior after two useful probes.
-[Transport contract](docs/specs/snapshot-json-v1.md) · [A27 replay](../lab/docs/results/2026/11-21/information-snapshot-transport.md)
+[Transport contract](docs/specs/snapshot-json-v1.md) · A27 replay (local Lab record `docs/results/2026/11-21/information-snapshot-transport.md`)
 
 The additive resource-collection task exposes one-shot item features,
 movement walls, a public collected mask and replayable deterministic prefixes.
@@ -152,12 +158,12 @@ ordered board and collected mask into a separate receiver.
 Its independent offline wheel passed 188 component tests and the complete
 Lab successor-feature comparison.
 [Native contract](docs/specs/resource-collection-v1.md) ·
-[Lab result](../lab/docs/results/2026/11-18/successor-features-study.md)
+Lab result (local Lab record `docs/results/2026/11-18/successor-features-study.md`)
 
 The additive [matrix-game/v1 contract](docs/specs/matrix-game-v1.md) adds concealed
 row/column commitments and signed zero-sum rewards. Fourteen focused source
 checks and an independent pure-payoff example pass. A29's
-[separate acceptance](../lab/docs/results/2026/11-18/selfplay-league-study.md)
+separate acceptance (local Lab record `docs/results/2026/11-18/selfplay-league-study.md`)
 passes all 126 installed tests, selected-prefix replay and complete league
 execution/readbacks. Earlier fourteen modules and metadata remain unchanged;
 the component owns no optimizer or exploitability metric.
@@ -271,6 +277,8 @@ Outside this component: LLM RL post-training algorithms, a general trainer, or t
 
 Use independently, or register a pinned version in [Lab](https://github.com/alvarovillalbaa/lab). A dependency on Lab is never required. Libraries connect through declared dependencies or explicit artifact/job interfaces.
 
-[Specification and next work](docs/specs/README.md) · [Extraction provenance](docs/sources/lab-provenance.json)
+[Specification and next work](docs/specs/README.md) · [Extraction provenance](docs/provenance/lab-provenance.json)
 
 MIT applies to the code and authored documentation in this repository. External datasets, model weights, provider services, and third-party projects retain their own terms.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)

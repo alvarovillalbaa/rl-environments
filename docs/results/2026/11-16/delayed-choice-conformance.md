@@ -52,8 +52,8 @@ Checks ran against source via an explicit `PYTHONPATH`, without sibling imports.
 At this source-check stage, wheel construction and fresh installation were not
 run because Storage Guard rejected allocation. Subsequent offline acceptance
 under an explicit task exception verified the locked local wheel and fresh
-isolated installation; see [Lab's report](../../../../../lab/docs/results/2026/11-16/rl-installed-acceptance.md)
-and [receipt](../../../../../lab/docs/results/2026/11-16/rl-installed-acceptance-v1.json).
+isolated installation; see Lab's report (local Lab record `docs/results/2026/11-16/rl-installed-acceptance.md`)
+and receipt (local Lab record `docs/results/2026/11-16/rl-installed-acceptance-v1.json`).
 The later proof does not imply publication, pin changes or normal Git-URL
 dependency resolution.
 

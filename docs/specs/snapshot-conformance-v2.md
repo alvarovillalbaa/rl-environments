@@ -29,9 +29,9 @@ PYTHONPATH=src python3 -B -m unittest discover -s tests/adversarial \
 
 This is bounded verification of native in-memory records. See the
 [JSON contract](snapshot-json-v1.md) for byte transport. The
-[archived v1 study](../../../lab/docs/results/2026/11-19/snapshot-restore-credit-study.md)
+archived v1 study (local Lab record `docs/results/2026/11-19/snapshot-restore-credit-study.md`)
 retains the earlier checker and its original evidence.
 
-The [Lab comparison](../../../lab/docs/results/2026/11-19/snapshot-conformance-types-study.md)
+The Lab comparison (local Lab record `docs/results/2026/11-19/snapshot-conformance-types-study.md`)
 reproduces all four type faults on the historical checker and verifies their
 rejection and replay compatibility from fresh local wheel installations.

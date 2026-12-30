@@ -43,7 +43,7 @@ complete-episode readers reject them.
 Run examples/certified_maze.py or python -m rl_environments.maze. The latter
 generates and consumes 72 size/level/terminal/seed combinations. Twelve focused
 tests include separate hand expectations and independently implemented BFS.
-The [separate A26 acceptance](../../../lab/docs/results/2026/11-18/solvable-maze-study.md)
+The separate A26 acceptance (local Lab record `docs/results/2026/11-18/solvable-maze-study.md`)
 records the fresh twelve-module wheel and all 84 installed component tests;
 it does not broaden the previous eleven-module A24 receipt. Lab owns teacher policies, Q learning,
 diversity/generalization measures and any use of local blocked directions to

@@ -5,12 +5,12 @@ Last updated: 2026-11-18
 Status: delayed-choice/v1, chain/v1 and switch/v1 source implementations and
 bounded conformance checks execute. The exact local snapshot passed offline
 wheel/fresh-install acceptance under a task-scoped storage exception; see
-[Lab's report](../../../lab/docs/results/2026/11-16/rl-installed-acceptance.md)
-and [receipt](../../../lab/docs/results/2026/11-16/rl-installed-acceptance-v1.json).
+Lab's report (local Lab record `docs/results/2026/11-16/rl-installed-acceptance.md`)
+and receipt (local Lab record `docs/results/2026/11-16/rl-installed-acceptance-v1.json`).
 No general trainer is implemented. The later additive
 [causal-discovery/v1 contract](causal-discovery-v1.md) supplies an authored binary
 copy family for Lab's B29 consumer. Its separate
-[result and acceptance](../../../lab/docs/results/2026/11-17/causal-discovery-study.md)
+result and acceptance (local Lab record `docs/results/2026/11-17/causal-discovery-study.md`)
 verify all 50 installed component tests and complete source/repeat/installed
 execution. Earlier receipts retain their exact earlier snapshots. Other
 environment families and general adapters remain planned.
@@ -18,7 +18,7 @@ environment families and general adapters remain planned.
 The later additive [goal-grid/v1 contract](goal-grid-v1.md) supplies five-action
 navigation, strict complete-episode readers and source-bound first-hit relabel
 certificates for Lab's A22 consumer. Its
-[separate acceptance](../../../lab/docs/results/2026/11-17/hindsight-replay-study.md)
+separate acceptance (local Lab record `docs/results/2026/11-17/hindsight-replay-study.md`)
 passes 60 installed component tests, complete source/repeat/installed equality,
 actual learned-table/update replay and owned cleanup. Earlier eight runtime
 modules and dependency-free metadata remain unchanged.
@@ -26,13 +26,13 @@ modules and dependency-free metadata remain unchanged.
 The additive [information-discovery/v1 contract](information-discovery-v1.md)
 defines hidden-goal/probe/random-screen outcomes, exact conditional laws,
 separate random channels and strict prefix replay. Its
-[A27 acceptance](../../../lab/docs/results/2026/11-18/information-novelty-study.md)
+A27 acceptance (local Lab record `docs/results/2026/11-18/information-novelty-study.md`)
 passes all 98 installed component tests and complete known-model study/consumer
 readback. Earlier source modules and selected pins retain their exact scope.
 
 The additive [bit-control/v1 contract](bit-control-v1.md) defines explicit
 two-bit point/goal control, irrelevant cyclic noise, clocks, masks and strict
-atomic native prefix replay. Its [B30 acceptance](../../../lab/docs/results/2026/11-18/representation-study.md)
+atomic native prefix replay. Its B30 acceptance (local Lab record `docs/results/2026/11-18/representation-study.md`)
 passes all 140 installed component tests, exhaustive selected native edges and
 complete source/repeat/installed representation studies. It adds no generic
 state minimizer, learned encoder or trainer. Earlier fifteen runtime modules
@@ -42,7 +42,7 @@ The additive [cue-bit/v1 contract](cue-bit-v1.md) provides partial, persistent
 or reset-only goal cues over unchanged bit-control dynamics. Public observations
 and privileged snapshots have separate explicit types; strict cue/native replay
 is atomic. Twenty focused native checks, all 160 installed component tests and
-the independent consumer pass in B27's [separate acceptance](../../../lab/docs/results/2026/11-18/privileged-study.md).
+the independent consumer pass in B27's separate acceptance (local Lab record `docs/results/2026/11-18/privileged-study.md`).
 Earlier sixteen runtime modules and dependency metadata are unchanged. Teacher
 policy search, public-history imitation and information ceilings belong to Lab.
 
@@ -50,7 +50,7 @@ The additive [reward-goal/v1 contract](reward-goal-v1.md) defines hidden
 two-feature linear rewards, deterministic expert ties, public comparisons,
 terminal deployment and strict atomic complete-prefix replay. Ten focused
 controls, the independent consumer and all 170 installed tests pass in
-B28's [separate acceptance](../../../lab/docs/results/2026/11-18/goals-study.md).
+B28's separate acceptance (local Lab record `docs/results/2026/11-18/goals-study.md`).
 Earlier seventeen modules and metadata remain unchanged; posterior inference,
 query selection and return contingency planning belong to Lab.
 
@@ -58,7 +58,7 @@ The additive [disruption-route/v1 contract](disruption-route-v1.md) defines
 two-leg routing with a persistent private weather mask, public selected-route
 feedback and strict atomic prefix replay. Twelve focused controls, the independent
 72-episode example and all 182 installed tests pass in B23's
-[separate acceptance](../../../lab/docs/results/2026/11-18/tail-risk-study.md).
+separate acceptance (local Lab record `docs/results/2026/11-18/tail-risk-study.md`).
 The component supplies no implicit distribution or risk optimizer; Lab owns
 those experiments. Earlier eighteen runtime modules and metadata remain unchanged.
 
@@ -68,19 +68,19 @@ The resource-collection contract exposes a fixed clock, movement and item
 features. Reward weighting and the successor-feature experiment belong to
 the consumer. Its local wheel and installed study passed.
 [Resource collection v1](resource-collection-v1.md) ·
-[Verification](../../../lab/docs/results/2026/11-18/successor-features-study.md)
+Verification (local Lab record `docs/results/2026/11-18/successor-features-study.md`)
 
 The additive [matrix-game/v1 contract](matrix-game-v1.md) defines concealed
 commitments, signed zero-sum payoffs, role masks, truncation and complete replay.
 Fourteen source checks pass. A29's
-[separate acceptance](../../../lab/docs/results/2026/11-18/selfplay-league-study.md)
+separate acceptance (local Lab record `docs/results/2026/11-18/selfplay-league-study.md`)
 passes 126 installed tests, all 68 selected prefixes and complete league
 readbacks. It adds no general multi-agent adapter, optimizer or Nash solver.
 
 The additive [cooperation-signaling/v1 contract](cooperation-signaling-v1.md)
 defines explicit role turns, private/public observations, symbol permutations,
 termination/truncation and strict replay. Fourteen focused source checks pass;
-the [separate A28 acceptance](../../../lab/docs/results/2026/11-18/cooperation-crossplay-study.md)
+the separate A28 acceptance (local Lab record `docs/results/2026/11-18/cooperation-crossplay-study.md`)
 passes all 112 installed tests and complete source/repeat/installed cross-play
 readbacks. It is not an adapter for the existing single-actor protocol, and
 adds no learner. Earlier thirteen runtime modules and metadata are unchanged.
@@ -88,7 +88,7 @@ adds no learner. Earlier thirteen runtime modules and metadata are unchanged.
 The additive [solvable-maze/v1 specification](solvable-maze-v1.md) defines
 seeded feasible task generation, configuration-bound shortest solution traces,
 local observations and native complete-prefix replay. Its separate
-[A26 acceptance](../../../lab/docs/results/2026/11-18/solvable-maze-study.md)
+A26 acceptance (local Lab record `docs/results/2026/11-18/solvable-maze-study.md`)
 covers all 84 current installed component tests and independent consumers.
 Earlier evidence retains its exact source sets.
 
@@ -156,7 +156,7 @@ own locks; the extended package is a different byte set from the earlier export.
 
 The additive [resource-budget/v1 specification](resource-budget-v1.md) defines
 observable overspending, refill timing, strict complete-prefix replay and finite
-resource kernels. Its separate [A24 acceptance](../../../lab/docs/results/2026/11-18/budget-policy-study.md)
+resource kernels. Its separate A24 acceptance (local Lab record `docs/results/2026/11-18/budget-policy-study.md`)
 covers all 72 current installed component tests and independent kernel/example
 consumers. Earlier receipts below retain their original source sets.
 

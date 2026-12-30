@@ -16,7 +16,7 @@ cross-process verification.
 The delayed-choice native and JSON suites exercise malformed generator states
 at both ends of the cursor range, including states whose only set bits are in
 the low part of the first word. A failed native restore leaves the receiving
-episode intact. [Lab's digest-pinned rejection and credit check](../../lab/docs/results/2026/11-20/snapshot-rng-degeneracy.md)
+episode intact. Lab's digest-pinned rejection and credit check (local Lab record `docs/results/2026/11-20/snapshot-rng-degeneracy.md`)
 
 `tests/unit/test_matrix_game.py` adds fourteen T1/T2 checks for pure signed
 payoffs, cyclic dominance, concealed first commitments, masks, atomic invalid

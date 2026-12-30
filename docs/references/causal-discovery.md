@@ -26,7 +26,7 @@ forecast scoring, RNG and episode boundaries. The environment deliberately
 models shared latent causes and a known bounded hypothesis family. It does
 not provide general causal identification, discovery from real observational
 data, neural learning, Gymnasium adaptation or a guarantee against every
-possible hidden-state leak. Lab's [frozen B29 protocol](../../../lab/experiments/causal_discovery/PROTOCOL-v1.md)
+possible hidden-state leak. Lab's frozen B29 protocol (local Lab record `experiments/causal_discovery/PROTOCOL-v1.md`)
 owns the separate experiment-design comparison and exact source/install proof.
 
 ## Resume the same probes under different mechanisms
@@ -51,4 +51,4 @@ The terminal forecast uses the configured mechanism's exact held-out
 marginals and leaves the RNG state at the last probe. The simulator
 packet is privileged. An agent that must choose its own next action
 also needs its policy state or a replay of its public history.
-[Wire contract](../specs/snapshot-json-v1.md) · [Lab verification](../../../lab/docs/results/2026/11-25/causal-snapshot-transport.md)
+[Wire contract](../specs/snapshot-json-v1.md) · Lab verification (local Lab record `docs/results/2026/11-25/causal-snapshot-transport.md`)

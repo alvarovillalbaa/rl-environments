@@ -65,6 +65,6 @@ The [independent example](../../examples/causal_discovery.py) uses no Lab import
 Lab owns Bayesian policies, held-out queries, study budgets and comparisons.
 The earlier installed RL receipt does not establish installation of this new
 candidate; its own acceptance must identify the entire selected byte set.
-The later [B29 result](../../../lab/docs/results/2026/11-17/causal-discovery-study.md)
+The later B29 result (local Lab record `docs/results/2026/11-17/causal-discovery-study.md`)
 records that separate proof: 50 installed tests, full study equality, native
 ledger/byte readback and completed teardown. Candidate publication remains separate.

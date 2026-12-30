@@ -34,7 +34,7 @@ For goal `11`, it flips the high bit for `-1` and collects for `+10`, for a
 suffix return of `+9`. Restoring the environment yields the same public
 observation and keeps the cue absent at this clock. To reproduce the history
 policy's decision, resume with both the restored observation and policy memory
-saved from public inputs. [Lab replay](../../../lab/docs/results/2026/11-20/cue-snapshot-resume.md)
+saved from public inputs. Lab replay (local Lab record `docs/results/2026/11-20/cue-snapshot-resume.md`)
 
 ## Delayed reward has an exact expectation
 
@@ -80,7 +80,7 @@ For seed `50000`, the first draw is about `0.45941`. With success thresholds
 action 1 with probability `p = 0.5`, its logit gets `p * (1 - p) * (1 - 0) =
 0.25` in the paired comparison. A draw of zero makes both actions succeed
 and erases that difference. The study also checks why a matching file digest
-cannot validate the generator state. [Lab replay and worked example](../../../lab/docs/results/2026/11-20/snapshot-rng-degeneracy.md)
+cannot validate the generator state. Lab replay and worked example (local Lab record `docs/results/2026/11-20/snapshot-rng-degeneracy.md`)
 
 ### The cursor selects the draw used for credit
 
@@ -97,7 +97,7 @@ produces no terminal draw, so a test that checks only truncated episodes can
 miss the change. Native restore and both JSON paths now check exact state
 types before changing the receiving episode. A valid integer cursor still
 needs the caller's provenance when it must refer to a particular saved run.
-[Native and cross-process replay](../../../lab/docs/results/2026/11-20/native-snapshot-state-types.md)
+Native and cross-process replay (local Lab record `docs/results/2026/11-20/native-snapshot-state-types.md`)
 
 ## Termination and truncation remain distinct
 
@@ -122,7 +122,7 @@ episode. Position `(1, 0)` occurs after both moves, but a relabel to
 that goal ends after the first east move. The later witness establishes
 that the new goal was achieved. The earlier first hit determines the
 transition that receives credit.
-[Pinned cache and separate receiver processes](../../../lab/docs/results/2026/11-20/goal-grid-snapshot-transport.md)
+Pinned cache and separate receiver processes (local Lab record `docs/results/2026/11-20/goal-grid-snapshot-transport.md`)
 
 ### Resume a maze with the clock and return intact
 
@@ -143,7 +143,7 @@ prefix has already spent three moves and ends one row north of the start.
 Returning south and then moving east four times reaches the goal in
 eight total moves. Following the recorded policy's loop instead spends
 all 64 moves. Both outcomes use the same saved state.
-[Native transport contract](../specs/snapshot-json-v1.md) · [Archived A26 branch and verification](../../../lab/docs/results/2026/11-21/maze-snapshot-transport.md)
+[Native transport contract](../specs/snapshot-json-v1.md) · Archived A26 branch and verification (local Lab record `docs/results/2026/11-21/maze-snapshot-transport.md`)
 
 ### Preserve overspending after a refill
 
@@ -166,7 +166,7 @@ prefix excess one. The second has zero excess. A snapshot includes the
 actions and accumulated values so the reader can recompute that difference.
 The artifact SHA-256 identifies the chosen packet, and native replay
 checks that the packet's accounting follows from those actions.
-[Portable budget test](../../../lab/docs/results/2026/11-21/resource-budget-snapshot-transport.md)
+Portable budget test (local Lab record `docs/results/2026/11-21/resource-budget-snapshot-transport.md`)
 
 ### When a decimal reward rounds to zero
 
@@ -187,7 +187,7 @@ because the rounded value is a positive subnormal.
 Matching the expected SHA-256 confirms that the receiver loaded the
 selected bytes. Even an independently pinned packet requires the number
 and native replay checks before a receiver can resume it.
-[Portable replay and acceptance evidence](../../../lab/docs/results/2026/11-25/snapshot-number-range.md)
+Portable replay and acceptance evidence (local Lab record `docs/results/2026/11-25/snapshot-number-range.md`)
 
 ### Resume one-shot collection from a saved prefix
 
@@ -210,7 +210,7 @@ The codec checks that the board and action prefix produce the claimed
 mask. The chosen packet's digest identifies the prefix across processes.
 The Lab reader applies the original study's reward function to the
 restored state and compares the suffix to the archived rollout.
-[Native transport contract](../specs/resource-collection-v1.md) · [B24 resume verification](../../../lab/docs/results/2026/11-21/resource-collection-snapshot-transport.md)
+[Native transport contract](../specs/resource-collection-v1.md) · B24 resume verification (local Lab record `docs/results/2026/11-21/resource-collection-snapshot-transport.md`)
 
 ### Resume when two private states look the same
 
@@ -228,7 +228,7 @@ is 1. The snapshot keeps the seed, target and speaker action. Native
 replay checks that these values agree. A retained packet digest selects
 one of the two valid prefixes even though both satisfy the same replay
 rules. Keep these snapshots inside the simulator and verification tools.
-[Archived branch checks](../../../lab/docs/results/2026/11-21/two-actor-snapshot-transport.md)
+Archived branch checks (local Lab record `docs/results/2026/11-21/two-actor-snapshot-transport.md`)
 
 ### Resume probes and reconstruct beliefs
 
@@ -248,7 +248,7 @@ probability `4/13`. The screen has the same likelihood under either target
 and leaves the odds unchanged. This is an exact calculation for the
 specified sensor model. Keep the privileged simulator packet out of the
 policy input. Lab replays retained actions and observations.
-[Information Discovery contract](../specs/information-discovery-v1.md) · [Archived A27 continuations](../../../lab/docs/results/2026/11-21/information-snapshot-transport.md)
+[Information Discovery contract](../specs/information-discovery-v1.md) · Archived A27 continuations (local Lab record `docs/results/2026/11-21/information-snapshot-transport.md`)
 
 ## Conformance tests need independent failure cases
 

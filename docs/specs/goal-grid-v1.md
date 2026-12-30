@@ -36,7 +36,7 @@ These unsigned digests establish local consistency; they do not establish a
 trusted signer, anti-replay service or adversarial authenticity.
 
 The component makes no goal-split or replay-pool policy. Lab's
-[A22 consumer](../../../lab/experiments/hindsight_replay/README.md) owns those
+A22 consumer (local Lab record `experiments/hindsight_replay/README.md`) owns those
 choices, tabular training, representation controls and evidence. Existing runtime
 modules, metadata and composition pins are retained. Run the independent
 `examples/goal_relabel.py` and the focused T1/T2 `tests/unit/test_goal_grid.py`.

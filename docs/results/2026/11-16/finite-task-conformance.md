@@ -56,8 +56,8 @@ generality remain unverified.
 These source checks used only Python's standard library and attempted no build
 or install. Later offline acceptance under the approved task-scoped exception
 verified a locked wheel, fresh isolated installation and native/console checks.
-[Lab's report](../../../../../lab/docs/results/2026/11-16/rl-installed-acceptance.md)
-and [receipt](../../../../../lab/docs/results/2026/11-16/rl-installed-acceptance-v1.json)
+Lab's report (local Lab record `docs/results/2026/11-16/rl-installed-acceptance.md`)
+and receipt (local Lab record `docs/results/2026/11-16/rl-installed-acceptance-v1.json`)
 own that separate evidence; publication, pin changes and normal Git-URL
 dependency resolution remain unproved.
 The package file set has grown, so the finite-task consumer needs its own full

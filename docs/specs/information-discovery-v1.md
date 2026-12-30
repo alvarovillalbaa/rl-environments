@@ -56,7 +56,7 @@ to this task's existing native replay. Use a separately retained packet
 digest to select the saved prefix, and restore into a matching
 `InformationEnv`. A policy that depends on earlier observations needs its
 own public history or belief state.
-[Snapshot transport contract](snapshot-json-v1.md) · [A27 cross-process verification](../../../lab/docs/results/2026/11-21/information-snapshot-transport.md)
+[Snapshot transport contract](snapshot-json-v1.md) · A27 cross-process verification (local Lab record `docs/results/2026/11-21/information-snapshot-transport.md`)
 
 The focused tests in `tests/unit/test_information.py` include exact conditional
 kernels, lifecycle/leakage checks, channel isolation with an injected coupled

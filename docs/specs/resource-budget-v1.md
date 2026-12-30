@@ -48,6 +48,6 @@ Run `examples/budgeted_service.py` or
 conservation, refill/end timing, healed violations, history invariance, typed
 atomic replay and complete kernels. Lab owns all training, objective penalties,
 held-out splits and policy filtering. Earlier nine runtime modules and metadata
-remain unchanged. [A24's separate acceptance](../../../lab/docs/results/2026/11-18/budget-policy-study.md)
+remain unchanged. A24's separate acceptance (local Lab record `docs/results/2026/11-18/budget-policy-study.md`)
 records fresh independent installation of this extended source set and all 72
 installed component tests. This does not extend earlier A22/A23 receipt scopes.

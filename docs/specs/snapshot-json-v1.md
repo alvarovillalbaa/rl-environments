@@ -165,7 +165,7 @@ root or one-step prefix as the factual episode advances and restore it on
 the receiver when a branch is needed.
 
 Snapshot bytes contain privileged episode state. Keep them in the snapshot
-and worker interface. The [Lab verification](../../../lab/docs/results/2026/11-19/snapshot-process-replay-study.md)
+and worker interface. The Lab verification (local Lab record `docs/results/2026/11-19/snapshot-process-replay-study.md`)
 checks independent producer and receiver processes using CPython 3.11.16
 and 3.14.7. That matrix establishes compatibility for those versions and
 the declared native tasks.
